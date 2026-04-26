@@ -10,20 +10,39 @@
 @section('content')
     <section class="hero">
         <div class="container">
-            <div class="hero-inner">
-                <span class="section-badge">ضيافة احترافية بالرياض</span>
-                <h1>قهوجيين وصبابين قهوة محترفين بالرياض</h1>
-                <p>نوفر لكم طاقم ضيافة مدرّب لجميع مناسباتكم في الرياض: زواجات، مجالس، حفلات تخرج، معارض، استقبالات عائلية، وفعاليات شركات. هدفنا أن تصل القهوة والشاي لضيوفكم بطريقة راقية ومنظمة، وأن يبقى صاحب المناسبة متفرغا لاستقبال ضيوفه.</p>
-                <div class="hero-btns">
-                    <a href="https://wa.me/{{ config('business.whatsapp') }}" class="btn btn-whatsapp" target="_blank" rel="nofollow noopener noreferrer" data-track="cta_whatsapp_click" data-placement="home_hero" data-target="https://wa.me/{{ config('business.whatsapp') }}">احجز عبر واتساب</a>
-                    <a href="tel:{{ config('business.phone') }}" class="btn btn-call" data-track="cta_call_click" data-placement="home_hero" data-target="tel:{{ config('business.phone') }}">اتصل الآن</a>
-                    <a href="{{ route('services.index') }}" class="btn btn-light">تصفح خدماتنا</a>
+            <div class="hero-shell">
+                <div class="hero-inner">
+                    <span class="hero-kicker">ضيافة سعودية راقية داخل الرياض</span>
+                    <h1>قهوجيين وصبابين قهوة بالرياض… <span class="hero-highlight">خل ضيافة ضيوفك علينا</span></h1>
+                    <div class="hero-subhead">قهوجيين وقهوجيات وصبابين وصبابات قهوة بالرياض للزواجات والمجالس والاستقبالات</div>
+                    <p>نوفر طاقم ضيافة للرجال والنساء يشمل قهوجيات بالرياض، صبابين قهوة بالرياض، صبابات قهوة، مباشرات قهوة، وضيافة مناسبات بالرياض مع تقديم قهوة وشاي حسب عدد الضيوف ونوع المناسبة</p>
+                    <div class="hero-btns">
+                        <a href="https://wa.me/{{ config('business.whatsapp') }}" class="btn btn-whatsapp" target="_blank" rel="nofollow noopener noreferrer" data-track="cta_whatsapp_click" data-placement="home_hero" data-target="https://wa.me/{{ config('business.whatsapp') }}">احجز عبر واتساب</a>
+                        <a href="tel:{{ config('business.phone') }}" class="btn btn-call" data-track="cta_call_click" data-placement="home_hero" data-target="tel:{{ config('business.phone') }}">اتصل الآن</a>
+                    </div>
+                    <div class="hero-cta-note">للحجز السريع: 0553797377 — أرسل نوع المناسبة والحي وعدد الضيوف</div>
+                    <div class="trust-row">
+                        <span class="trust-pill">خدمة داخل الرياض</span>
+                        <span class="trust-pill">قهوجيين وقهوجيات</span>
+                        <span class="trust-pill">صبابين وصبابات</span>
+                        <span class="trust-pill">زي موحد</span>
+                        <span class="trust-pill">زواجات ومجالس</span>
+                        <span class="trust-pill">استجابة سريعة</span>
+                    </div>
                 </div>
-                <div class="trust-row">
-                    <span class="trust-pill">+500 مناسبة</span>
-                    <span class="trust-pill">طاقم مدرّب</span>
-                    <span class="trust-pill">أزياء موحدة</span>
-                    <span class="trust-pill">التزام بالمواعيد</span>
+
+                <div class="hero-visual" aria-label="مشهد ضيافة سعودية فاخرة">
+                    <div class="hero-photo-card">
+                        <img src="{{ asset('ChatGPT Image 27 أبريل 2026، 01_58_14 ص.png') }}" alt="قهوجيين وصبابين قهوة بالرياض لتقديم القهوة والشاي في ضيافة المناسبات والزواجات" loading="eager" width="640" height="720">
+                        <div class="hero-photo-caption">
+                            <strong>تقديم قهوة وشاي بالرياض</strong>
+                            <span>تنظيم ضيافة يليق بضيوفكم من أول فنجان</span>
+                        </div>
+                    </div>
+                    <div class="hero-floating-card">
+                        <b>حجز سريع</b>
+                        <span>واتساب أو اتصال مباشر داخل الرياض</span>
+                    </div>
                 </div>
             </div>
         </div>
